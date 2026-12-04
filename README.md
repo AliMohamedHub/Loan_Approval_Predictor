@@ -125,9 +125,9 @@ The notebook resolves the repo root whether it is launched from the repo root or
 
 This project was a collaboration between:
 
-- Aly Mohamed
-- Safa Walid
+- Ali Mohamed
 - Nour Ehab
+- Safa Walid
 
 ## License
 
