@@ -2,6 +2,10 @@
 
 Predict whether a loan application will be approved, using a scikit-learn / XGBoost pipeline and a Streamlit demo.
 
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://loan-approval-predictor-ali.streamlit.app/)
+
+**🚀 Live demo:** [loan-approval-predictor-ali.streamlit.app](https://loan-approval-predictor-ali.streamlit.app/)
+
 ![Python](https://img.shields.io/badge/Python-3.14-blue)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-1.9-orange)
 ![XGBoost](https://img.shields.io/badge/XGBoost-3.4-red)
@@ -20,6 +24,14 @@ This project walks through a complete tabular ML workflow:
 7. Export of the best model and a Streamlit app
 
 The key design choice is **zero leakage**: the test set is never resampled, never filtered, and never used to fit an encoder or an outlier bound.
+
+## App Preview
+
+| Input form | Approved prediction |
+|---|---|
+| ![App overview](reports/figures/app_overview.png) | ![Approved prediction](reports/figures/app_approved.png) |
+
+Try it live: **https://loan-approval-predictor-ali.streamlit.app/**
 
 ## Dataset
 
